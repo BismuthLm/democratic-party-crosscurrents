@@ -4,7 +4,7 @@ window.CROSSCURRENTS_DATA = {
     "title": "Democratic Power Index",
     "subtitle": "Who is gaining ground inside the Democratic coalition?",
     "editorialAsOf": "2026-08-28",
-    "generatedOn": "2026-10-12",
+    "generatedOn": "2026-10-19",
     "cycle": "2025–2026",
     "methodVersion": "2.1",
     "scope": "Three formal House ideological caucuses, plus a separate broad-wing primary tracker",
@@ -22,7 +22,7 @@ window.CROSSCURRENTS_DATA = {
         "coverageByFaction": {
           "progressive": "2026-08-31",
           "newdem": "2026-08-31",
-          "bluedog": "2026-08-31"
+          "bluedog": "2026-09-30"
         }
       },
       "opinion": {
@@ -295,7 +295,7 @@ window.CROSSCURRENTS_DATA = {
       "values": {
         "progressive": 307043.02599999995,
         "newdem": 214991.0905,
-        "bluedog": 97187.412
+        "bluedog": 101643.5780952381
       },
       "asOf": "2026-08-31",
       "sources": [
@@ -315,7 +315,7 @@ window.CROSSCURRENTS_DATA = {
       "values": {
         "progressive": 6140860.52,
         "newdem": 4299821.81,
-        "bluedog": 1943748.24
+        "bluedog": 2134515.14
       },
       "asOf": "2026-08-31",
       "sources": [
@@ -335,7 +335,7 @@ window.CROSSCURRENTS_DATA = {
       "values": {
         "progressive": 7065618.54,
         "newdem": 3557368.21,
-        "bluedog": 1967000.83
+        "bluedog": 2144683.92
       },
       "asOf": "2026-08-31",
       "sources": [
@@ -355,7 +355,7 @@ window.CROSSCURRENTS_DATA = {
       "values": {
         "progressive": 81.78,
         "newdem": 25.25,
-        "bluedog": 24.75
+        "bluedog": 25.54
       },
       "asOf": "2026-08-31",
       "sources": [
@@ -375,7 +375,7 @@ window.CROSSCURRENTS_DATA = {
       "values": {
         "progressive": 72.53533451765534,
         "newdem": 10.211733566764298,
-        "bluedog": 31.644965132784126
+        "bluedog": 32.382110637908596
       },
       "asOf": "2026-08-31",
       "sources": [
@@ -415,7 +415,7 @@ window.CROSSCURRENTS_DATA = {
       "values": {
         "progressive": 630000,
         "newdem": 680000,
-        "bluedog": 303500
+        "bluedog": 341000
       },
       "asOf": "2026-08-31",
       "sources": [
@@ -435,7 +435,7 @@ window.CROSSCURRENTS_DATA = {
       "values": {
         "progressive": 177609.24,
         "newdem": 981209.15,
-        "bluedog": 192512.44
+        "bluedog": 205596.25
       },
       "asOf": "2026-08-31",
       "sources": [
@@ -455,7 +455,7 @@ window.CROSSCURRENTS_DATA = {
       "values": {
         "progressive": 60800.599207920786,
         "newdem": 37717.735175438596,
-        "bluedog": 194374.824
+        "bluedog": 213451.51400000002
       },
       "asOf": "2026-08-31",
       "sources": [
@@ -1967,6 +1967,124 @@ window.CROSSCURRENTS_DATA = {
           "progressive": 60800.599207920786,
           "newdem": 37717.735175438596,
           "bluedog": 194374.824
+        },
+        "agenda_breadth": {
+          "progressive": 10,
+          "newdem": 11,
+          "bluedog": 4
+        },
+        "current_policy_outputs": {
+          "progressive": 10,
+          "newdem": 31,
+          "bluedog": 4
+        },
+        "documented_policy_wins_90d": {
+          "progressive": 0,
+          "newdem": 0,
+          "bluedog": 1
+        },
+        "recent_win_points": {
+          "progressive": 14,
+          "newdem": 6,
+          "bluedog": 6
+        },
+        "source_coverage": {
+          "progressive": 13,
+          "newdem": 10,
+          "bluedog": 9
+        }
+      }
+    },
+    {
+      "date": "2026-10-19",
+      "label": "Automated FEC refresh",
+      "editorialAsOf": "2026-08-28",
+      "fecAsOf": "2026-08-31",
+      "metrics": {
+        "published_members": {
+          "progressive": 101,
+          "newdem": 114,
+          "bluedog": 10
+        },
+        "democratic_leadership_offices": {
+          "progressive": 8,
+          "newdem": 6,
+          "bluedog": 0
+        },
+        "standing_committee_ranking_members": {
+          "progressive": 12,
+          "newdem": 6,
+          "bluedog": 0
+        },
+        "membership_change_floor": {
+          "progressive": 1,
+          "newdem": 4,
+          "bluedog": 0
+        },
+        "freshman_119": {
+          "progressive": 7,
+          "newdem": 25,
+          "bluedog": null
+        },
+        "endorsed_candidates_2026": {
+          "progressive": 25,
+          "newdem": 34,
+          "bluedog": 12
+        },
+        "known_primary_wins_2026": {
+          "progressive": 3,
+          "newdem": 3,
+          "bluedog": 1
+        },
+        "red_to_blue_2026": {
+          "progressive": null,
+          "newdem": 20,
+          "bluedog": 4
+        },
+        "pac_receipts_monthly": {
+          "progressive": 307043.02599999995,
+          "newdem": 214991.0905,
+          "bluedog": 101643.5780952381
+        },
+        "pac_total_receipts": {
+          "progressive": 6140860.52,
+          "newdem": 4299821.81,
+          "bluedog": 2134515.14
+        },
+        "pac_disbursements": {
+          "progressive": 7065618.54,
+          "newdem": 3557368.21,
+          "bluedog": 2144683.92
+        },
+        "individual_contribution_share": {
+          "progressive": 81.78,
+          "newdem": 25.25,
+          "bluedog": 25.54
+        },
+        "unitemized_individual_share": {
+          "progressive": 72.53533451765534,
+          "newdem": 10.211733566764298,
+          "bluedog": 32.382110637908596
+        },
+        "independent_expenditures": {
+          "progressive": 2437130.5,
+          "newdem": 0,
+          "bluedog": 0
+        },
+        "candidate_contributions": {
+          "progressive": 630000,
+          "newdem": 680000,
+          "bluedog": 341000
+        },
+        "cash_on_hand": {
+          "progressive": 177609.24,
+          "newdem": 981209.15,
+          "bluedog": 205596.25
+        },
+        "receipts_per_member": {
+          "progressive": 60800.599207920786,
+          "newdem": 37717.735175438596,
+          "bluedog": 213451.51400000002
         },
         "agenda_breadth": {
           "progressive": 10,
