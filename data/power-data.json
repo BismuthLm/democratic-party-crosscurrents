@@ -3,7 +3,7 @@
     "title": "Democratic Power Index",
     "subtitle": "Who is gaining ground inside the Democratic coalition?",
     "editorialAsOf": "2026-08-28",
-    "generatedOn": "2026-10-26",
+    "generatedOn": "2026-11-02",
     "cycle": "2025–2026",
     "methodVersion": "2.1",
     "scope": "Three formal House ideological caucuses, plus a separate broad-wing primary tracker",
@@ -2114,6 +2114,124 @@
     },
     {
       "date": "2026-10-26",
+      "label": "Automated FEC refresh",
+      "editorialAsOf": "2026-08-28",
+      "fecAsOf": "2026-10-14",
+      "metrics": {
+        "published_members": {
+          "progressive": 101,
+          "newdem": 114,
+          "bluedog": 10
+        },
+        "democratic_leadership_offices": {
+          "progressive": 8,
+          "newdem": 6,
+          "bluedog": 0
+        },
+        "standing_committee_ranking_members": {
+          "progressive": 12,
+          "newdem": 6,
+          "bluedog": 0
+        },
+        "membership_change_floor": {
+          "progressive": 1,
+          "newdem": 4,
+          "bluedog": 0
+        },
+        "freshman_119": {
+          "progressive": 7,
+          "newdem": 25,
+          "bluedog": null
+        },
+        "endorsed_candidates_2026": {
+          "progressive": 25,
+          "newdem": 34,
+          "bluedog": 12
+        },
+        "known_primary_wins_2026": {
+          "progressive": 3,
+          "newdem": 3,
+          "bluedog": 1
+        },
+        "red_to_blue_2026": {
+          "progressive": null,
+          "newdem": 20,
+          "bluedog": 4
+        },
+        "pac_receipts_monthly": {
+          "progressive": 305316.74454545457,
+          "newdem": 225389.2681818182,
+          "bluedog": 99829.78000000001
+        },
+        "pac_total_receipts": {
+          "progressive": 6716968.38,
+          "newdem": 4958563.9,
+          "bluedog": 2196255.16
+        },
+        "pac_disbursements": {
+          "progressive": 7543370.12,
+          "newdem": 3920436.67,
+          "bluedog": 2216421.16
+        },
+        "individual_contribution_share": {
+          "progressive": 81.38,
+          "newdem": 22.67,
+          "bluedog": 26.09
+        },
+        "unitemized_individual_share": {
+          "progressive": 72.17721705173916,
+          "newdem": 10.448356138359314,
+          "bluedog": 32.71146710813182
+        },
+        "independent_expenditures": {
+          "progressive": 2443793,
+          "newdem": 0,
+          "bluedog": 0
+        },
+        "candidate_contributions": {
+          "progressive": 660000,
+          "newdem": 795500,
+          "bluedog": 341000
+        },
+        "cash_on_hand": {
+          "progressive": 275965.52,
+          "newdem": 1276882.78,
+          "bluedog": 195599.03
+        },
+        "receipts_per_member": {
+          "progressive": 66504.63742574258,
+          "newdem": 43496.17456140351,
+          "bluedog": 219625.516
+        },
+        "agenda_breadth": {
+          "progressive": 10,
+          "newdem": 11,
+          "bluedog": 4
+        },
+        "current_policy_outputs": {
+          "progressive": 10,
+          "newdem": 31,
+          "bluedog": 4
+        },
+        "documented_policy_wins_90d": {
+          "progressive": 0,
+          "newdem": 0,
+          "bluedog": 1
+        },
+        "recent_win_points": {
+          "progressive": 14,
+          "newdem": 6,
+          "bluedog": 6
+        },
+        "source_coverage": {
+          "progressive": 13,
+          "newdem": 10,
+          "bluedog": 9
+        }
+      }
+    },
+    {
+      "date": "2026-11-02",
       "label": "Automated FEC refresh",
       "editorialAsOf": "2026-08-28",
       "fecAsOf": "2026-10-14",
